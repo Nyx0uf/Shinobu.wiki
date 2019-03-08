@@ -1,0 +1,1 @@
+- [Configuration](https://github.com/Nyx0uf/shinobu/wiki/Configuration)
