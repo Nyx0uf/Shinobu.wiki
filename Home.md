@@ -1,1 +1,2 @@
-- [Configuration](https://github.com/Nyx0uf/shinobu/wiki/Configuration)
+- [Configuration](https://github.com/Nyx0uf/shinobu/wiki/Configuration) : Example configuration
+- [Settings](https://github.com/Nyx0uf/shinobu/wiki/Settings) : Description of the available settings
