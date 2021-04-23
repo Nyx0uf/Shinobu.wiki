@@ -1,10 +1,10 @@
-### Appearance
+# Appearance
 
 #### Number of columns (default: *2*)
 
 Number of columns used to display albums / artists, etc… No effect if `Browse by directories` is on.
 
-### Behaviour
+# Behaviour
 
 #### Use pretty_mpd_db (default: *on*)
 
